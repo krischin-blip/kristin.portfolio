@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF9F5">
+  <title>Student Portfolio</title>
+  <meta name="description" content="A student portfolio for education, technical skills, projects, and certificates.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Student Portfolio">
+  <meta property="og:description" content="Explore the education, technical skills, projects, and certificates in this student portfolio.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/portfolio-data.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Portfolio home">
+        <span class="monogram" data-field="monogram" aria-hidden="true">YN</span>
+        <span class="brand-name" data-field="name">[Your Name]</span>
+      </a>
+      <button class="menu-toggle icon-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav" hidden>
+        <span data-icon="menu"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> Welcome to my portfolio</p>
+          <h1 id="hero-title" data-field="name">[Your Name]</h1>
+          <p class="hero-role" data-field="role">[Your title or academic specialization]</p>
+          <p class="hero-intro" data-field="intro">[Add a short introduction about what you study, what interests you, and what you like to build.]</p>
+          <div class="actions hero-actions">
+            <a class="button" href="#projects">View My Projects <span data-icon="arrow-up-right"></span></a>
+            <a class="button button-outline" href="#contact">Contact Me</a>
+            <a class="button button-outline" data-resume-download hidden download>Download Resume <span data-icon="download"></span></a>
+          </div>
+          <div class="hero-socials" id="hero-socials" role="group" aria-label="Social links"></div>
+        </div>
+        <div class="portrait-composition">
+          <div class="portrait-decoration" aria-hidden="true">
+            <span class="portrait-wash"></span>
+            <span class="portrait-ribbon"></span>
+            <span class="sparkle sparkle-top">✧</span>
+            <span class="sparkle sparkle-small">✦</span>
+            <span class="portrait-stem" data-icon="stem"></span>
+          </div>
+          <figure class="portrait-media" id="profile-media">
+            <div class="portrait-placeholder">
+              <span class="placeholder-emblem" data-icon="image"></span>
+              <span>Profile photo placeholder</span>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="container about-grid reveal">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> A little background</p>
+          <h2 id="about-title">About Me</h2>
+          <p class="about-lead" id="about-intro">[Introduce yourself and share what drew you to technology.]</p>
+        </div>
+        <dl class="about-details" id="about-details"></dl>
+      </div>
+    </section>
+
+    <section id="education" class="section blush-section" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> Academic background</p>
+          <h2 id="education-title">Education</h2>
+        </div>
+        <ol class="timeline reveal" id="education-list"></ol>
+      </div>
+    </section>
+
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> Tools and technologies</p>
+          <h2 id="skills-title">Technical Skills</h2>
+        </div>
+        <div class="card-grid skill-grid reveal" id="skills-list"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section blush-section" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> Selected work</p>
+          <h2 id="projects-title">Projects</h2>
+        </div>
+        <div class="card-grid reveal" id="projects-list"></div>
+        <div class="github-panel" id="github-panel" hidden>
+          <div class="section-heading">
+            <h3>GitHub Repositories</h3>
+            <p id="github-status" role="status"></p>
+          </div>
+          <ul class="repository-grid" id="github-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates" class="section" aria-labelledby="certificates-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> Courses and credentials</p>
+          <h2 id="certificates-title">Certificates</h2>
+        </div>
+        <div class="card-grid reveal" id="certificates-list"></div>
+      </div>
+    </section>
+
+    <section id="resume" class="section resume-section" aria-labelledby="resume-title">
+      <div class="container">
+        <div class="resume-panel reveal">
+          <div class="resume-copy">
+            <span class="section-icon" data-icon="file"></span>
+            <div>
+              <h2 id="resume-title">Resume</h2>
+              <p id="resume-summary">[Add a brief professional summary.]</p>
+              <p class="availability" id="resume-status">Resume file not provided.</p>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="button button-outline" id="resume-unavailable" type="button" disabled>Download Resume</button>
+            <a class="button" data-resume-download hidden download>Download Resume <span data-icon="download"></span></a>
+            <a class="button button-outline" id="resume-preview" hidden>Preview Resume <span data-icon="arrow-up-right"></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+      <div class="container contact-grid reveal">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> Get in touch</p>
+          <h2 id="contact-title">Let’s Connect</h2>
+          <ul class="contact-links" id="contact-links"></ul>
+        </div>
+        <form class="contact-form" id="contact-form" aria-describedby="contact-note">
+          <div class="form-grid">
+            <label for="contact-name">Full name <input id="contact-name" name="name" autocomplete="name" required maxlength="120"></label>
+            <label for="contact-email">Email address <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="254"></label>
+          </div>
+          <label for="contact-subject">Subject <input id="contact-subject" name="subject" required maxlength="160"></label>
+          <label for="contact-message">Message <textarea id="contact-message" name="message" rows="5" required maxlength="4000"></textarea></label>
+          <p id="contact-note" class="availability">Message delivery is unavailable until a contact form service is configured.</p>
+          <button class="button" type="submit" id="contact-submit" disabled>Send Message <span data-icon="send"></span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand" href="#home" aria-label="Portfolio home">
+          <span class="monogram" data-field="monogram" aria-hidden="true">YN</span>
+          <span data-field="name">[Your Name]</span>
+        </a>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#about">About</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+        </nav>
+        <a class="back-top" href="#home">Back to top <span data-icon="arrow-up"></span></a>
+      </div>
+      <div class="footer-bottom">
+        <small>© <span id="copyright-year"></span> <span data-field="name">[Your Name]</span></small>
+        <div class="footer-socials" id="footer-socials" role="group" aria-label="Social links"></div>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="preview-dialog" id="preview-dialog" aria-labelledby="preview-title">
+    <div class="dialog-header">
+      <h2 id="preview-title"></h2>
+      <button class="icon-button" id="close-preview" type="button" aria-label="Close preview" autofocus><span data-icon="close"></span></button>
+    </div>
+    <div id="preview-content"></div>
+  </dialog>
+  <noscript><p class="no-script">Enable JavaScript to display portfolio details and use previews.</p></noscript>
+</body>
+</html>
